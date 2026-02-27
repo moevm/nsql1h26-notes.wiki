@@ -1,1 +1,1 @@
-Welcome to the nsql1h26-notes wiki!
+**[UI макет](https://github.com/moevm/nsql1h26-notes/wiki/Макет-и-сценарий-использования#ui-макет)**
